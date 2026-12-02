@@ -1,0 +1,12 @@
+Tested with EPICS base-7.0.10 over RS322 against Edwards EXT75DX Turbomolecular pump reporting:
+
+Pump Model EXT75DX
+Firmware   D39647631B
+Bootloader D39647620B
+
+Service functions not supported on EXT75DX (only by nEXT models), previously:
+
+Tested with EPICS R3.14.12.3 over RS232 against Edwards nEXT Turbomolecular pump reporting:
+Pump Model nEXT-P2 
+Firmware   D39649602C
+Bootloader D37479601C
