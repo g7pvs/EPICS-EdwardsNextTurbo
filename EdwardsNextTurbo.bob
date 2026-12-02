@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<display version="2.0.0">
+  <widget type="label" version="2.0.0">
+    <name>Label</name>
+    <class>TITLE</class>
+    <text>Edwards Turbomolecular Pump</text>
+    <x use_class="true">0</x>
+    <y use_class="true">0</y>
+    <width>340</width>
+    <height>31</height>
+    <font use_class="true">
+      <font name="Header 1" family="Liberation Sans" style="BOLD" size="22.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color name="Text" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <transparent use_class="true">true</transparent>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_1</name>
+    <text>Supply Voltage:</text>
+    <y>70</y>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:VOLTAGE</pv_name>
+    <x>110</x>
+    <y>70</y>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_2</name>
+    <text>Speed:</text>
+    <x>240</x>
+    <y>130</y>
+    <width>80</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_1</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:MOTORSPEED:RPS</pv_name>
+    <x>360</x>
+    <y>130</y>
+    <width>110</width>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_3</name>
+    <text>Supply Current:</text>
+    <y>100</y>
+    <width>110</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_2</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:CURRENT</pv_name>
+    <x>110</x>
+    <y>100</y>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_4</name>
+    <text>Supply Wattage:</text>
+    <y>130</y>
+    <width>110</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_3</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:POWER</pv_name>
+    <x>110</x>
+    <y>130</y>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button</name>
+    <actions>
+      <action type="write_pv">
+        <description>Write PV</description>
+        <pv_name>pva://EdwardsNextTurbo:ACN:STARTPUMP</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <pv_name>pva://EdwardsNextTurbo:ACN:STARTPUMP</pv_name>
+    <text>Pump Start</text>
+    <x>510</x>
+    <y>70</y>
+    <width>110</width>
+    <height>29</height>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_1</name>
+    <actions>
+      <action type="write_pv">
+        <description>Write PV</description>
+        <pv_name>pva://EdwardsNextTurbo:ACN:STOPPUMP</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <pv_name>pva://EdwardsNextTurbo:ACN:STOPPUMP</pv_name>
+    <text>Pump Stop</text>
+    <x>510</x>
+    <y>120</y>
+    <width>110</width>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_5</name>
+    <text>Motor Temp:</text>
+    <x>240</x>
+    <y>100</y>
+    <width>120</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_4</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:MOTORTEMP</pv_name>
+    <x>360</x>
+    <y>100</y>
+    <width>110</width>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_6</name>
+    <text>Controller Temp:</text>
+    <x>240</x>
+    <y>70</y>
+    <width>110</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_5</name>
+    <pv_name>pva://EdwardsNextTurbo:STS:CONTROLLERTEMP</pv_name>
+    <x>360</x>
+    <y>70</y>
+    <width>110</width>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update_6</name>
+    <pv_name>pva://EdwardsNextTurbo:VSN:MODEL</pv_name>
+    <x>110</x>
+    <y>40</y>
+    <height>19</height>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_7</name>
+    <text>Model</text>
+    <x>1</x>
+    <y>40</y>
+    <width>70</width>
+  </widget>
+</display>
